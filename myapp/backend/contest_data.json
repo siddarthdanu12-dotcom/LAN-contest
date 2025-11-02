@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "scrypt:32768:8:1$LqfmubTKhvtSYdjr$281e4fbc6f04b748de326f3a2f63ed7eee2e88fbffb9540635a6d7716e48bc024d1b7a228f98ebb02d2689d624253ba0786fc60f6fdca5915d7696a21acc5b25",
+      "role": "admin",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "status": "active",
+      "online": true,
+      "lastActive": "2025-11-02T17:15:59.875107"
+    }
+  ],
+  "contests": [],
+  "submissions": []
+}
